@@ -1,6 +1,7 @@
-This page lists everything you need to build JetBot, along with purchasing links from popular vendors.
+こちらではJetBotを製作するのに必要なパーツを日本から購入する際に参考にしていただけるBOMリストを掲載しております。
 
-Some of the parts are 3D printed.  We provide the STL files needed to print these parts.  Please see our [3d printing](3d-printing) page for tips on printing.
+いくつかのパーツは3Dプリンターでの製作が必要なのですがそのためのSTLファイルも提供しております。
+3Dプリンターに関する詳細な情報はこちらをご覧ください [3d printing](3d-printing)。
 
 ### Common parts
 

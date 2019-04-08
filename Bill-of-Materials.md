@@ -51,31 +51,23 @@ JetBotを動かすためにはWiFiモジュール、またはWiFi USBドング�
 | --- | --: | --: | --- | --- |
 | WiFi USB ドングル | 1 | 1,150円 | [アマゾン](https://www.amazon.co.jp/dp/B071DRF9FN/) | "WLI-UC-GNM2S" |
 
-### Wheels
+### ホイール（タイヤ）
 
-You need wheels with a "TT" motor shaft connector for each JetBot.  Select an option and get the parts specified.
+JetBotにはTTモーターシャフト付きのホイール（タイヤ）が必要です。
 
-#### Option 1 (default) - 65mm
+#### 65mmのホイール（タイヤ）
 
-|  **Part** | **Quantity** | **Cost** | **URL** | **Notes** |
+|  **部品** | **数量** | **価格** | **URL** | **備考** |
 | --- | --: | --: | --- | --- |
-| Wheel | 2 | $3.00 | [Adafruit](https://www.adafruit.com/product/3763) | 65mm diameter |
+| ホイール | 2 | $3.00 | [Adafruit](https://www.adafruit.com/product/3763) | 65mm diameter |
 | Caster base | 1 | -- | [STL file](../../jetbot/blob/master/assets/caster_base_65mm.stl) | for 65mm wheel|
 | Caster shroud | 1 | -- | [STL file](../../jetbot/blob/master/assets/caster_shroud_65mm.stl) | for 65mm wheel |
 
-#### Option 2 - 60mm
+### ハードウェアの組み立て
 
-|  **Part** | **Quantity** | **Cost** | **URL** | **Notes** |
-| --- | --: | --: | --- | --- |
-| Wheel | 2 | $5.00 | [Adafruit](http://adafru.it/3757) | 60mm diameter |
-| Caster base | 1 | -- | [STL file](../../jetbot/blob/master/assets/caster_base_60mm.stl) | for 60mm wheel |
-| Caster shroud | 1 | -- | [STL file](../../jetbot/blob/master/assets/caster_shroud_60mm.stl) | for 60mm wheel |
+JetBotを組み立てるには下記の部品が必要です。組み立てるJetBotの台数に合わせた数量の部品を購入してください。
 
-### Assembly Hardware
-
-You need the following parts to build JetBot.  They come in packs, so order the quantity you need for the number of JetBots you are going to build.
-
-|  **Part** | **Qty per JetBot** | **Qty per pack** | **Cost per JetBot** | **URL** | **Notes** |
+|  **部品** | **JetBot 1台に必要な数量** | **1袋あたりの数量** | **JetBot 1台当たりに必要な価格** | **URL** | **備考** |
 | --- | --- | --: | --: | --: | --- |
 |  Adhesive pads | 2 | 48 | $0.14 | [Amazon](http://amzn.com/B01FIK56Q4) | |
 |  M2 screw | 20 | 100 | $1.29 | [Amazon](http://amzn.com/B00YBMRAH4) | 8mm long, self tapping |
@@ -83,6 +75,6 @@ You need the following parts to build JetBot.  They come in packs, so order the 
 |  M3 nut | 4 | 100 | $0.24 | [Amazon](https://amzn.to/2tb8PMo) |  |
 |  Jumper wires | 4 | 40 | $0.13 | [Amazon](https://amzn.to/2tacYQD) | Female-female, ~20cm |
 
-## Next
+## 次のステップ
 
-Follow the [hardware setup](hardware-setup).
+ハードウェアのセットアップを参照ください [ハードウェアのセットアップ](hardware-setup)。

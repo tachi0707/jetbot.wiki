@@ -17,7 +17,7 @@ You need these components for each JetBot.
 | ボールキャスター | 1 | 352円 | [ロボショップ](https://www.robotshop.com/jp/ja/pololu-ball-caster-3-4-in-metal-ball.html) | 3/4”金属ボール入り |
 | バッテリー | 1 | 1,799円 | [アマゾン](https://www.amazon.co.jp/dp/B07NY9N2S2/ref=cm_sw_em_r_mt_dp_U_thXMCbE710XHM) | 10000mAh 大容量 3A、USB Type-C 3ポート出力 |
 | USB cable pack | 1 | $6.99 | [Amazon](http://amzn.com/B01N337FQF/) | Type A to Micro, right angle |
-| *PiOLED* display | 1 | $14.95 | [Adafruit](http://adafru.it/3527), [Amazon](https://amzn.to/2GgxUxX) |  |
+| *PiOLED*ディスプレイ | 1 | 2,419円 | [スイッチサイエンス](https://www.switch-science.com/catalog/3393/), [アマゾン](https://www.amazon.co.jp/Adafruit-PiOLED-128x32-%E3%83%A2%E3%83%8E%E3%82%AF%E3%83%AD-Raspberry/dp/B071FSZ56K) |  |
 | *PiOLED* header | 1 | $5.95 | [Adafruit](http://adafru.it/1541), [Amazon](https://amzn.to/2taLSJf) | 2x(3+) right angle male |
 | Chassis | 1 | -- | [STL file](../../jetbot/blob/master/assets/chassis.stl) | see [3D printing](3d-printing) | |
 | Camera Mount | 1 | -- | [STL file](../../jetbot/blob/master/assets/camera_mount.stl) | see [3D printing](3d-printing) |

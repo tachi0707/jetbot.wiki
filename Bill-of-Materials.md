@@ -13,7 +13,7 @@ You need these components for each JetBot.
 | Micro SDカード | 1 | 1,456円 | [アマゾン](https://www.amazon.co.jp/Samsung-microSD-Class10-%E6%9C%80%E5%A4%A7%E8%BB%A2%E9%80%81%E9%80%9F%E5%BA%A6100MB-MB-MC64GA/dp/B07536W6GR) | 64GB |
 | Power supply | 1 | $7.50 | [Adafruit](http://bit.ly/af1995) | Micro USB, 5V, 2.5A |
 | Motor | 2 | 493円 | [スイッチサイエンス](https://www.switch-science.com/catalog/2793/)| [ホイールセットはアマゾンで取り扱いあり](https://www.amazon.co.jp/dp/B01HTC5C86/) |
-| Motor Driver | 1 | $19.95 | [Adafruit](http://adafru.it/2927), [Amazon](https://amzn.to/2GvJhBA) |  |
+| Motor Driver | 1 | 2,248円 | [RSオンライン](https://jp.rs-online.com/web/p/motor-control-development-kits/1245528/), [マルツ](https://www.marutsu.co.jp/pc/i/10560550/) |  |
 | Caster ball | 1 | $6.30 | [Amazon](http://amzn.com/B01N2S7CX6/) | 1-inch diameter |
 | Battery | 1 | $15.99 | [Amazon](https://amzn.to/2WRcIUe) | 2x 5V/3A output, 10,000mAh |
 | USB cable pack | 1 | $6.99 | [Amazon](http://amzn.com/B01N337FQF/) | Type A to Micro, right angle |

@@ -42,8 +42,8 @@ JetBotを動かすためにはWiFiモジュール、またはWiFi USBドング�
 
 |  **部品** | **数量** | **価格** | **URL** | **備考** |
 | --- | --: | --: | --- | --- |
-| WiFi card | 1 | $18.95 | [Amazon](https://amzn.to/2WKEkum), [NewEgg](https://www.neweggbusiness.com/Product/Product.aspx?Item=9SIV21M85N2699) | M2, Intel Wireless-AC 8265 |
-| WiFi antenna | 2 | $5.06 | [Arrow](https://www.arrow.com/en/products/2042811100/molex) | U.FL connectors |
+| WiFi カード | 1 | 3,480円 | [アマゾン](https://www.amazon.co.jp/dp/B075ZVKKM7/ref=cm_sw_em_r_mt_dp_U_m7YJCbYK6AP9X) | M2, Intel Wireless-AC 8265 |
+| WiFi アンテナ | 2 | $5.06 | [Arrow](https://www.arrow.com/en/products/2042811100/molex) | U.FL connectors |
 
 #### Option 2 - USB Dongle
 

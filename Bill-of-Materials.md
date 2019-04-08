@@ -36,11 +36,11 @@ JetBot用には適切なセンサーで適切なイメージ入力データを�
 
 ### WiFi
 
-You need a WiFi solution for each JetBot.  Select an option and get the parts specified.
+JetBotを動かすためにはWiFiモジュール、またはWiFi USBドングルが必要です。
 
-#### Option 1 (default) - M2 Card + Antennas
+#### オプション 1 - M2カード + アンテナ
 
-|  **Part** | **Quantity** | **Cost** | **URL** | **Notes** |
+|  **部品** | **数量** | **価格** | **URL** | **備考** |
 | --- | --: | --: | --- | --- |
 | WiFi card | 1 | $18.95 | [Amazon](https://amzn.to/2WKEkum), [NewEgg](https://www.neweggbusiness.com/Product/Product.aspx?Item=9SIV21M85N2699) | M2, Intel Wireless-AC 8265 |
 | WiFi antenna | 2 | $5.06 | [Arrow](https://www.arrow.com/en/products/2042811100/molex) | U.FL connectors |

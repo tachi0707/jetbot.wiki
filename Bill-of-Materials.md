@@ -32,7 +32,7 @@ JetBot用には適切なセンサーで適切なイメージ入力データを�
 |  **部品** | **数量** | **価格** | **URL** | **備考** |
 | --- | --: | --: | --- | --- |
 | カメラ | 1 | 3,800円 | [アマゾン](https://www.amazon.co.jp/Raspberry-V2%E3%82%AB%E3%83%A1%E3%83%A9%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB-Pi%E3%82%AB%E3%83%A1%E3%83%A9V2%E5%AF%BE%E5%BF%9C-%E9%9D%99%E6%AD%A2%E7%94%BB%E3%81%A8%E9%8C%B2%E7%94%BB%E3%83%93%E3%83%87%E3%82%AA%E3%81%AE%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88-219%E7%94%A8%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%81%E3%83%83%E3%83%97/dp/B07JKXSBL7), [Adafruit](http://adafru.it/3099) | Raspberry Pi Camera V2 |
-| Camera lens attachment | 1 | $18.99 | [Amazon(1)](https://amzn.com/B07HMXJ9Y1), [Amazon(2)](https://amzn.com/B07HF81BVL/), [eBay](https://ebay.us/Fz7HGd) | 160-degree FoV |
+| カメラモジュール | 1 | 2,198円 | [アマゾン](https://www.amazon.co.jp/Raspberry-V2%E3%82%AB%E3%83%A1%E3%83%A9%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB-Pi%E3%82%AB%E3%83%A1%E3%83%A9V2%E5%AF%BE%E5%BF%9C-%E9%9D%99%E6%AD%A2%E7%94%BB%E3%81%A8%E9%8C%B2%E7%94%BB%E3%83%93%E3%83%87%E3%82%AA%E3%81%AE%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88-219%E7%94%A8%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%81%E3%83%83%E3%83%97/dp/B07JKXSBL7/ref=sr_1_4?hvadid=335357773345&hvdev=c&jp-ad-ap=0&keywords=raspberry+pi+camera+v2&qid=1554710935&s=gateway&sr=8-4) | 160-degree FoV |
 
 ### WiFi
 

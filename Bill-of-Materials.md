@@ -14,8 +14,8 @@ You need these components for each JetBot.
 | Power supply | 1 | $7.50 | [Adafruit](http://bit.ly/af1995) | Micro USB, 5V, 2.5A |
 | Motor | 2 | 493円 | [スイッチサイエンス](https://www.switch-science.com/catalog/2793/)| [ホイールセットはアマゾンで取り扱いあり](https://www.amazon.co.jp/dp/B01HTC5C86/) |
 | Motor Driver | 1 | 2,248円 | [RSオンライン](https://jp.rs-online.com/web/p/motor-control-development-kits/1245528/), [マルツ](https://www.marutsu.co.jp/pc/i/10560550/) |  |
-| Caster ball | 1 | $6.30 | [Amazon](http://amzn.com/B01N2S7CX6/) | 1-inch diameter |
-| Battery | 1 | $15.99 | [Amazon](https://amzn.to/2WRcIUe) | 2x 5V/3A output, 10,000mAh |
+| ボールキャスター | 1 | 352円 | [ロボショップ](https://www.robotshop.com/jp/ja/pololu-ball-caster-3-4-in-metal-ball.html) | 3/4”金属ボール入り |
+| バッテリー | 1 | 1,799円 | [アマゾン](https://www.amazon.co.jp/dp/B07NY9N2S2/ref=cm_sw_em_r_mt_dp_U_thXMCbE710XHM) | 10000mAh 大容量 3A、USB Type-C 3ポート出力 |
 | USB cable pack | 1 | $6.99 | [Amazon](http://amzn.com/B01N337FQF/) | Type A to Micro, right angle |
 | *PiOLED* display | 1 | $14.95 | [Adafruit](http://adafru.it/3527), [Amazon](https://amzn.to/2GgxUxX) |  |
 | *PiOLED* header | 1 | $5.95 | [Adafruit](http://adafru.it/1541), [Amazon](https://amzn.to/2taLSJf) | 2x(3+) right angle male |

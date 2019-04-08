@@ -9,7 +9,7 @@ You need these components for each JetBot.
 
 |  **Part** | **Quantity** | **Cost** | **URL** | **Notes** |
 | --- | --: | --: | --- | --- |
-| Jetson Nano | 1 |  $99.00 | [菱洋エレクトロ](https://ryoyo-gpu.jp/products/jetson/nano-developerkit/)  |  |
+| Jetson Nano | 1 |11,400円 | [菱洋エレクトロ](https://ryoyo-gpu.jp/products/jetson/nano-developerkit/),[マクニカ](https://www.clv.macnica.co.jp/products/nvidia/products/Jetson.html), [ネクスティ]  |  |
 | Micro SD card | 1 | $13.99 | [Amazon](https://amzn.to/2Us6bOv) | 64GB |
 | Power supply | 1 | $7.50 | [Adafruit](http://bit.ly/af1995) | Micro USB, 5V, 2.5A |
 | Motor | 2 | $5.90 | [Adafruit](http://adafru.it/3777), [Amazon(1)](https://amzn.to/2MYln32), [Amazon(2)](https://amzn.to/2MU9zPb) | "TT" form factor |

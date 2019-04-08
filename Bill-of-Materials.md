@@ -3,9 +3,9 @@
 いくつかのパーツは3Dプリンターでの製作が必要なのですがそのためのSTLファイルも提供しております。
 3Dプリンターに関する詳細な情報はこちらをご覧ください [3d printing](3d-printing)。
 
-### Common parts
+### JetBot部品
 
-You need these components for each JetBot.
+JetBot1台につき下記の部品を使用しています。
 
 |  **部品** | **数量** | **価格** | **URL** | **備考** |
 | --- | --: | --: | --- | --- |
@@ -22,21 +22,16 @@ You need these components for each JetBot.
 | Chassis | 1 | -- | [STL file](../../jetbot/blob/master/assets/chassis.stl) | see [3D printing](3d-printing) | |
 | Camera Mount | 1 | -- | [STL file](../../jetbot/blob/master/assets/camera_mount.stl) | see [3D printing](3d-printing) |
 
-### Camera
+### カメラ
 
-You need a camera with appropriate sensor and field of view for each JetBot.  Select an option and get the parts specified.
+JetBot用には適切なセンサーで適切なイメージ入力データを得るために以下のカメラを使用しています。
 
-#### Option 1 (default) - Leopard Imaging Camera
 
-|  **Part** | **Quantity** | **Cost** | **URL** | **Notes** |
+#### RPi カメラ V2 + Lens Attachment
+
+|  **部品** | **数量** | **価格** | **URL** | **備考** |
 | --- | --: | --: | --- | --- |
-| Camera | 1 | $29.00 | [Leopard Imaging](https://leopardimaging.com/product/li-imx219-mipi-ff-nano/) | LI-IMX219-MIPI-FF-NANO-**H145**|
-
-#### Option 2 - RPi Camera V2 + Lens Attachment
-
-|  **Part** | **Quantity** | **Cost** | **URL** | **Notes** |
-| --- | --: | --: | --- | --- |
-| Camera | 1 | $23.90 | [Amazon](https://amzn.to/2MSi6lL), [Adafruit](http://adafru.it/3099) | Raspberry Pi Camera V2 |
+| カメラ | 1 | 3,800円 | [アマゾン](https://www.amazon.co.jp/Raspberry-V2%E3%82%AB%E3%83%A1%E3%83%A9%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB-Pi%E3%82%AB%E3%83%A1%E3%83%A9V2%E5%AF%BE%E5%BF%9C-%E9%9D%99%E6%AD%A2%E7%94%BB%E3%81%A8%E9%8C%B2%E7%94%BB%E3%83%93%E3%83%87%E3%82%AA%E3%81%AE%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88-219%E7%94%A8%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%81%E3%83%83%E3%83%97/dp/B07JKXSBL7), [Adafruit](http://adafru.it/3099) | Raspberry Pi Camera V2 |
 | Camera lens attachment | 1 | $18.99 | [Amazon(1)](https://amzn.com/B07HMXJ9Y1), [Amazon(2)](https://amzn.com/B07HF81BVL/), [eBay](https://ebay.us/Fz7HGd) | 160-degree FoV |
 
 ### WiFi

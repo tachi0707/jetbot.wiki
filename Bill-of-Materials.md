@@ -9,8 +9,8 @@ You need these components for each JetBot.
 
 |  **部品** | **数量** | **価格** | **URL** | **備考** |
 | --- | --: | --: | --- | --- |
-| Jetson Nano | 1 |11,400円 | [菱洋エレクトロ](https://ryoyo-gpu.jp/products/jetson/nano-developerkit/),　[マクニカ](https://www.clv.macnica.co.jp/products/nvidia/products/Jetson.html)  |  |
-| Micro SD card | 1 | $13.99 | [Amazon](https://amzn.to/2Us6bOv) | 64GB |
+| Jetson Nano | 1 |　11,400円 | [菱洋エレクトロ](https://ryoyo-gpu.jp/products/jetson/nano-developerkit/),　[マクニカ](https://www.clv.macnica.co.jp/products/nvidia/products/Jetson.html)  |  |
+| Micro SDカード | 1 | 1,456円 | [アマゾン](https://www.amazon.co.jp/Samsung-microSD-Class10-%E6%9C%80%E5%A4%A7%E8%BB%A2%E9%80%81%E9%80%9F%E5%BA%A6100MB-MB-MC64GA/dp/B07536W6GR) | 64GB |
 | Power supply | 1 | $7.50 | [Adafruit](http://bit.ly/af1995) | Micro USB, 5V, 2.5A |
 | Motor | 2 | $5.90 | [Adafruit](http://adafru.it/3777), [Amazon(1)](https://amzn.to/2MYln32), [Amazon(2)](https://amzn.to/2MU9zPb) | "TT" form factor |
 | Motor Driver | 1 | $19.95 | [Adafruit](http://adafru.it/2927), [Amazon](https://amzn.to/2GvJhBA) |  |

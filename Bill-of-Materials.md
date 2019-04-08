@@ -19,8 +19,8 @@ JetBot1台につき下記の部品を使用しています。
 | USB cable pack | 1 | $6.99 | [Amazon](http://amzn.com/B01N337FQF/) | Type A to Micro, right angle |
 | *PiOLED*ディスプレイ | 1 | 2,419円 | [スイッチサイエンス](https://www.switch-science.com/catalog/3393/), [アマゾン](https://www.amazon.co.jp/Adafruit-PiOLED-128x32-%E3%83%A2%E3%83%8E%E3%82%AF%E3%83%AD-Raspberry/dp/B071FSZ56K) |  |
 | *PiOLED* header | 1 | $5.95 | [Adafruit](http://adafru.it/1541), [Amazon](https://amzn.to/2taLSJf) | 2x(3+) right angle male |
-| Chassis | 1 | -- | [STL file](../../jetbot/blob/master/assets/chassis.stl) | see [3D printing](3d-printing) | |
-| Camera Mount | 1 | -- | [STL file](../../jetbot/blob/master/assets/camera_mount.stl) | see [3D printing](3d-printing) |
+| シャシー | 1 | -- | [STL file](../../jetbot/blob/master/assets/chassis.stl) |  [3D printingを確認](3d-printing) | |
+| カメラ マウント | 1 | -- | [STL file](../../jetbot/blob/master/assets/camera_mount.stl) | [3D printingを確認](3d-printing) |
 
 ### カメラ
 
